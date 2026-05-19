@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+dist/
+build/
+exp/
+results/
+wandb/
+*.log
+.DS_Store
+checkpoints/
